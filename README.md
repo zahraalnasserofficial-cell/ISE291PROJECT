@@ -19,9 +19,6 @@ I led the exploratory analysis. Each figure is documented with four parts:
 - Business implication: what the hotel could do with this insight
 
 
-## Team
-Aljoiro
-Noor
-- [Name 1]
-- [Name 2]
-- [Name 3]
+# Team
+-Aljouri
+-Noor
